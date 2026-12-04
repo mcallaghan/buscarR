@@ -1,10 +1,3 @@
-pandoc: 2.19.2
-pkgdown: 2.0.7
-pkgdown_sha: ~
-articles:
-  stopping-criteria: stopping-criteria.html
-last_built: 2023-10-17T13:56Z
 urls:
-  reference: https://mcallaghan.github.io/buscarR/reference
-  article: https://mcallaghan.github.io/buscarR/articles
-
+  reference: https://buscarr.readthedocs.io/en/latest/reference
+  article: https://buscarr.readthedocs.io/en/latest/articles
